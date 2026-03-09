@@ -1,0 +1,144 @@
+/* TravelGenie AI — Dark Theme CSS */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-primary: #0e1117;
+    --bg-card: #1a1f2e;
+    --bg-card-hover: #222838;
+    --border-subtle: #2d3548;
+    --primary: #26a69a;
+    --primary-light: #4dd0c8;
+    --primary-dark: #00796b;
+    --accent: #ff8f00;
+    --accent-light: #ffb74d;
+    --text-primary: #e8eaf0;
+    --text-secondary: #a0a8bc;
+    --text-muted: #6b7394;
+    --success: #4caf50;
+    --danger: #ef5350;
+}
+
+/* Global */
+html,
+body,
+[class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Header styling */
+h1 {
+    background: linear-gradient(90deg, #4dd0c8, #26a69a, #00bcd4) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 700 !important;
+}
+
+h2,
+h3 {
+    color: #4dd0c8 !important;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0a1628 0%, #0e1f3d 50%, #0e2a1f 100%) !important;
+    border-right: 1px solid #1a2744 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #e0e6f0 !important;
+}
+
+[data-testid="stSidebar"] .stTextInput input,
+[data-testid="stSidebar"] .stNumberInput input,
+[data-testid="stSidebar"] .stTextArea textarea {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #e0e6f0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 8px !important;
+}
+
+[data-testid="stSidebar"] .stSelectbox>div>div {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Buttons */
+.stButton>button[kind="primary"],
+.stButton>button[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(90deg, #ff6f00, #ff8f00) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    padding: 0.6rem 1.5rem !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(255, 111, 0, 0.3) !important;
+}
+
+.stButton>button[kind="primary"]:hover,
+.stButton>button[data-testid="stBaseButton-primary"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 16px rgba(255, 111, 0, 0.5) !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 500;
+    color: #a0a8bc !important;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #4dd0c8 !important;
+}
+
+/* Metrics */
+[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #0e2a1f, #0e1f3d) !important;
+    padding: 16px !important;
+    border-radius: 12px !important;
+    border: 1px solid #1a3a2e !important;
+}
+
+[data-testid="stMetric"] label {
+    color: #a0a8bc !important;
+}
+
+[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: #4dd0c8 !important;
+    font-weight: 700 !important;
+}
+
+/* Dividers */
+hr {
+    border-color: #2d3548 !important;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Info/Warning/Error boxes */
+.stAlert {
+    border-radius: 10px !important;
+}
+
+/* Download button */
+.stDownloadButton>button {
+    background: linear-gradient(90deg, #00796b, #26a69a) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}

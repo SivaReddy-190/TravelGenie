@@ -1,0 +1,12 @@
+[
+    {"name": "Goa, India", "tagline": "Sun, Sand & Serenity", "best_for": "Beach lovers", "budget_3days_inr": 15000},
+    {"name": "Jaipur, India", "tagline": "The Pink City", "best_for": "History & culture", "budget_3days_inr": 12000},
+    {"name": "Manali, India", "tagline": "Mountain Paradise", "best_for": "Adventure seekers", "budget_3days_inr": 18000},
+    {"name": "Paris, France", "tagline": "City of Love", "best_for": "Romantic getaways", "budget_3days_inr": 120000},
+    {"name": "Tokyo, Japan", "tagline": "Future Meets Tradition", "best_for": "Tech & culture", "budget_3days_inr": 100000},
+    {"name": "Bali, Indonesia", "tagline": "Island of the Gods", "best_for": "Wellness & nature", "budget_3days_inr": 45000},
+    {"name": "Dubai, UAE", "tagline": "City of Gold", "best_for": "Luxury & shopping", "budget_3days_inr": 80000},
+    {"name": "Bangkok, Thailand", "tagline": "Street Food Capital", "best_for": "Foodies", "budget_3days_inr": 35000},
+    {"name": "Rome, Italy", "tagline": "Eternal City", "best_for": "History buffs", "budget_3days_inr": 95000},
+    {"name": "Rishikesh, India", "tagline": "Yoga Capital", "best_for": "Spiritual seekers", "budget_3days_inr": 8000}
+]

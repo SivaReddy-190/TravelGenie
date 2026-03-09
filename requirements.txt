@@ -1,0 +1,10 @@
+streamlit
+groq
+requests
+python-dotenv
+folium
+streamlit-folium
+plotly
+Pillow
+fpdf2
+streamlit-lottie
